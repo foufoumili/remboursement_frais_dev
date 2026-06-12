@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5b65c33253d94b50bd3e72d0a0490ed1" extends="task" label="Expense claim" max_length="40" name="x_2033876_rembou_0_u_expense_claim" type="collection">
+        <element label="Advance Amount" max_length="40" name="advance_amount" type="currency"/>
+        <element choice="3" label="Expense claim status" max_length="40" name="expense_claim_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pending Supervisor" sequence="2" value="pending_supervisor"/>
+                <element inactive_on_update="false" label="Imputation level 2" sequence="5" value="imputation_level_2"/>
+                <element inactive_on_update="false" label="Imputation" sequence="4" value="imputation"/>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+                <element inactive_on_update="false" label="Rejected" sequence="8" value="rejected"/>
+                <element inactive_on_update="false" label="Closed" sequence="7" value="closed"/>
+                <element inactive_on_update="false" label="Not Verified" sequence="3" value="not_verified"/>
+                <element inactive_on_update="false" label="Impute" sequence="6" value="impute"/>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+            </choice>
+        </element>
+        <element label="Supplier Code" max_length="40" name="supplier_code" type="string"/>
+        <element label="Coverage End" max_length="40" name="coverage_end" type="glide_date"/>
+        <element label="Total Amount" max_length="40" name="total_amount" type="currency"/>
+        <element label="Coverage Start" max_length="40" name="coverage_start" type="glide_date"/>
+    </element>
+</database>
