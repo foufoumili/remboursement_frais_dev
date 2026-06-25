@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource">
+    <ais_datasource action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conflict>false</conflict>
+        <filter/>
+        <force_late_binding>false</force_late_binding>
+        <name>Profile Table</name>
+        <retention_policy/>
+        <source>x_2033876_rembou_0_profile</source>
+        <sys_class_name>ais_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:33</sys_created_on>
+        <sys_id>453a62f853214b90bd3e72d0a0490eb0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Profile Table</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>ais_datasource_453a62f853214b90bd3e72d0a0490eb0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:33</sys_updated_on>
+        <type>internal</type>
+    </ais_datasource>
+</record_update>

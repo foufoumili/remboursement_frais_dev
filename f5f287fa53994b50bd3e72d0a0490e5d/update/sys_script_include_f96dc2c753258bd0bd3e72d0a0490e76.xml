@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2033876_rembou_0.AddressValidator</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>AddressValidator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var AddressValidator = Class.create();
+AddressValidator.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    validateAddress: function() {
+		
+        var address =
+            this.getParameter('sysparm_address');
+
+        var rm =
+            new sn_ws.RESTMessageV2();
+
+        rm.setHttpMethod('GET');
+
+        rm.setEndpoint(
+            'https://nominatim.openstreetmap.org/search?q=' +
+            encodeURIComponent(address) +
+            '&format=jsonv2&limit=1'
+        );
+
+        rm.setRequestHeader(
+            'User-Agent',
+            'ServiceNow Expense App'
+        );
+
+        var response = rm.execute();
+
+        var body = response.getBody();
+		gs.info("xxxxxxxxxxxxxxxxxx2"+response.getStatusCode());
+        return body;
+    },
+
+    type: 'AddressValidator'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 20:53:24</sys_created_on>
+        <sys_id>f96dc2c753258bd0bd3e72d0a0490e76</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>AddressValidator</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sys_script_include_f96dc2c753258bd0bd3e72d0a0490e76</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 21:37:37</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Ribbon Config ID</description>
+        <name>ribbonConfigId</name>
+        <page display_value="Remboursement de frais">d61a2ab804214b90534e498d0d3c0250</page>
+        <required_translations/>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>1a1a2ab8ff214b90a1a93f28658c5a3c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ribbonConfigId</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sys_ux_page_property_1a1a2ab8ff214b90a1a93f28658c5a3c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:09</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_2033876_rembou_0.d61a2ab804214b90534e498d0d3c0250.root.ribbonConfigId</unique_name>
+        <value>121a2ab88e214b902fb8f14f8327053d</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=1a1a2ab8ff214b90a1a93f28658c5a3c"/>
+</record_update>

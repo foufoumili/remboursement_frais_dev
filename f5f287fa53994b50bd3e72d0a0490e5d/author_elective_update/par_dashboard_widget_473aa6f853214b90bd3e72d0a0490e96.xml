@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">c73aa6f853214b90bd3e72d0a0490e88</canvas>
+        <component display_value="List">7ff373544303121093711347efb8f23c</component>
+        <component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^assigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe","id":"af3ae6f853214b90bd3e72d0a0490e28","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_2033876_rembou_0_u_expense_claim"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"x_2033876_rembou_0_u_expense_claim","headerTitle":"My Work","columns":""}</component_props>
+        <h>18</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:41</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>473aa6f853214b90bd3e72d0a0490e96</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>par_dashboard_widget_473aa6f853214b90bd3e72d0a0490e96</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:43</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>12</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</application>
+        <file_path/>
+        <instance_id>4dcf4b533b2b8e14c55a348aa4e45aee</instance_id>
+        <instance_name>dev280974</instance_name>
+        <name>par_dashboard_widget_473aa6f853214b90bd3e72d0a0490e96</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">c73aa6f853214b90bd3e72d0a0490e88</canvas><component display_value="List">7ff373544303121093711347efb8f23c</component><component_props>{"dataSources":[{"allowRealTime":true,"dataCategories":["trend","group","simple"],"filterQuery":"active=true^assigned_toDYNAMIC90d1921e5f510100a9ad2572f2b477fe","id":"af3ae6f853214b90bd3e72d0a0490e28","isDatabaseView":false,"preferredVisualizations":[],"sourceType":"table","tableOrViewName":"x_2033876_rembou_0_u_expense_claim"}],"additionalGroupByConfig":[],"allowAdditionalGroupByPerMetric":false,"componentId":"","contextMenuActions":[],"description":"","emptyStateAlignment":"vertical-centered","emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateIllustration":"no-data","enableCustomEmptyState":false,"enableDrilldown":true,"enableRealTimeUpdate":false,"filterConfigurations":"@state.parFilters","headingLevel":2,"metrics":[{"aggregateFunction":"COUNT","axisId":"primary","dataSource":"dGFibGVpbmNpZGVudDE3MzYzNjA0MzU5NjM=","id":"ZEdGaWJHVnBibU5wWkdWdWRERTNNell6TmpBME16VTVOak09MTczNjM2MDQzNjgwMQ==","numberFormat":{"customFormat":false}}],"showAdditionalGroupBySelector":false,"showFilterIcon":true,"showHeaderSeparator":false,"showHeader":true,"showLoadingIndicator":false,"wrapTitle":false,"parFilter":"","parFilterConfig":[],"allowListPagination":true,"columnLimit":0,"limit":10,"maxCharLimit":4000,"columnPreferenceKey":"","bareBorder":false,"wrapCellContent":"useLineBreaksUserPref","showPersonalization":false,"hideDotwalk":false,"showColumnReorder":false,"showColumnGrouping":false,"showColumnResizing":false,"showColumnFiltering":false,"showColumnSorting":true,"followFilters":true,"groupByField":"","showLinks":true,"showViewAll":true,"showInlineEditing":false,"table":"x_2033876_rembou_0_u_expense_claim","headerTitle":"My Work","columns":""}</component_props><h>18</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-15 23:05:41</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>473aa6f853214b90bd3e72d0a0490e96</sys_id><sys_mod_count>1</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package><sys_policy/><sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope><sys_update_name>par_dashboard_widget_473aa6f853214b90bd3e72d0a0490e96</sys_update_name><sys_updated_by>system</sys_updated_by><sys_updated_on>2026-06-15 23:05:43</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>12</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>44218533</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>fb05563753514390bd3e72d0a0490e01</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:43</sys_created_on>
+        <sys_id>673ae6f853214b90bd3e72d0a0490e40</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ecd88a12d0000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:43</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>273ae6f83f214b909c98ec7d5e9d513f</update_guid>
+        <update_guid_history>273ae6f83f214b909c98ec7d5e9d513f:44218533,0b3aa6f8e7214b90ee982ce57b961898:-1671048486</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">373ae6f853214b90bd3e72d0a0490e89</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:44</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>849ba84eae5542cdae823ed2319f2e21</sys_id>
+        <sys_metadata>473aa6f853214b90bd3e72d0a0490e96</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_scope_delete display_value="">00ff773d24f74e968002ba3076a23fb1</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_473aa6f853214b90bd3e72d0a0490e96</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_473aa6f853214b90bd3e72d0a0490e96">673ae6f853214b90bd3e72d0a0490e40</sys_update_version>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="Expense claim">907f5523531d8f50bd3e72d0a0490eea</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 13:28:06</sys_created_on>
+        <sys_id>b9397a9953214f90bd3e72d0a0490ed2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Expense claim</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_b9397a9953214f90bd3e72d0a0490ed2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 13:28:06</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</application>
+        <file_path/>
+        <instance_id>4dcf4b533b2b8e14c55a348aa4e45aee</instance_id>
+        <instance_name>dev280974</instance_name>
+        <name>sc_cat_item_catalog_b9397a9953214f90bd3e72d0a0490ed2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="Expense claim">907f5523531d8f50bd3e72d0a0490eea</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-17 13:28:06</sys_created_on><sys_id>b9397a9953214f90bd3e72d0a0490ed2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.Expense claim</sys_name><sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package><sys_policy/><sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope><sys_update_name>sc_cat_item_catalog_b9397a9953214f90bd3e72d0a0490ed2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-17 13:28:06</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>822845949</payload_hash>
+        <record_name>Service Catalog.Expense claim</record_name>
+        <reverted_from/>
+        <source>fb05563753514390bd3e72d0a0490e01</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 13:28:06</sys_created_on>
+        <sys_id>3d397a9953214f90bd3e72d0a0490ed9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed5c483e10000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 13:28:06</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>f5397a991e214f9001c40c36412ab2d8</update_guid>
+        <update_guid_history>f5397a991e214f9001c40c36412ab2d8:822845949</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.Expense claim">6949fa9953214f90bd3e72d0a0490ef1</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 13:28:22</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>054210a90c1946228863d808143e70f9</sys_id>
+        <sys_metadata>b9397a9953214f90bd3e72d0a0490ed2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.Expense claim</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_parent display_value="Expense claim">907f5523531d8f50bd3e72d0a0490eea</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_scope_delete display_value="">00ff773d24f74e968002ba3076a23fb1</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_b9397a9953214f90bd3e72d0a0490ed2</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_b9397a9953214f90bd3e72d0a0490ed2">3d397a9953214f90bd3e72d0a0490ed9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 13:28:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_2033876_rembou_0.FormatterUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>FormatterUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var FormatterUtils = Class.create();
+
+FormatterUtils.prototype = Object.extendsObject(
+    global.AbstractAjaxProcessor,
+    {
+
+        formatPhone: function() {
+
+            var phone =
+                this.getParameter('sysparm_phone') || '';
+
+            phone = phone.replace(/\D/g, '');
+
+            if (phone.length == 10) {
+
+                return '(' +
+                    phone.substring(0,3) +
+                    ') ' +
+                    phone.substring(3,6) +
+                    '-' +
+                    phone.substring(6);
+            }
+
+            return phone;
+        },
+
+        formatPostalCode: function() {
+
+            var postal =
+                this.getParameter('sysparm_postal') || '';
+
+            postal = postal.replace(/\s/g, '')
+                           .toUpperCase();
+
+            if (postal.length == 6) {
+
+                return postal.substring(0,3) +
+                       ' ' +
+                       postal.substring(3,6);
+            }
+
+            return postal;
+        },
+
+        formatCurrency: function() {
+
+            var amount =
+                parseFloat(
+                    this.getParameter('sysparm_amount')
+                );
+
+            if (isNaN(amount))
+                return '';
+
+            return amount.toFixed(2);
+        },
+
+        formatAddress: function() {
+
+            var address =
+                this.getParameter('sysparm_address') || '';
+
+            return address.trim();
+        },
+
+        capitalizeText: function() {
+
+            var text =
+                this.getParameter('sysparm_text') || '';
+
+            return text.replace(
+                /\b\w/g,
+                function(letter) {
+                    return letter.toUpperCase();
+                }
+            );
+        },
+
+        validateCoverageDates: function() {
+
+            var start =
+                this.getParameter('sysparm_start');
+
+            var end =
+                this.getParameter('sysparm_end');
+
+            if (start > end)
+                return 'INVALID';
+
+            return 'VALID';
+        },
+
+        type: 'FormatterUtils'
+    }
+);]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-24 14:53:08</sys_created_on>
+        <sys_id>6eaf8b2b53a98fd0bd3e72d0a0490ea8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>FormatterUtils</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sys_script_include_6eaf8b2b53a98fd0bd3e72d0a0490ea8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-24 15:25:49</sys_updated_on>
+    </sys_script_include>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_ribbon_config">
+    <sys_ux_ribbon_config action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>Remboursement de frais Ribbon Config</description>
+        <name>Remboursement de frais Ribbon Config</name>
+        <sys_class_name>sys_ux_ribbon_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:08</sys_created_on>
+        <sys_id>121a2ab88e214b902fb8f14f8327053d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Remboursement de frais Ribbon Config</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sys_ux_ribbon_config_121a2ab88e214b902fb8f14f8327053d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:08</sys_updated_on>
+    </sys_ux_ribbon_config>
+</record_update>

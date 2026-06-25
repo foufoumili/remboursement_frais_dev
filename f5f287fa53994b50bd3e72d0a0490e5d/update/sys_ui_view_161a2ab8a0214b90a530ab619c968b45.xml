@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-remboursement-de-frais-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 23:05:10</sys_created_on>
+        <sys_id>161a2ab8a0214b90a530ab619c968b45</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Remboursement de frais 0</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_update_name>sys_ui_view_161a2ab8a0214b90a530ab619c968b45</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 23:05:10</sys_updated_on>
+        <title>Workspace Remboursement de frais 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

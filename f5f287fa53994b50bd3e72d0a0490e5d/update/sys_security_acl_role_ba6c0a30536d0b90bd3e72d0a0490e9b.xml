@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-15 20:55:25</sys_created_on>
+        <sys_id>ba6c0a30536d0b90bd3e72d0a0490e9b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2033876_rembou_0_profile.x_2033876_rembou_0.requester</sys_name>
+        <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
+        <sys_security_acl display_value="x_2033876_rembou_0_profile">7a6c0a30536d0b90bd3e72d0a0490e96</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_ba6c0a30536d0b90bd3e72d0a0490e9b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-15 20:55:25</sys_updated_on>
+        <sys_user_role display_value="x_2033876_rembou_0.requester" name="x_2033876_rembou_0.requester">cef287fa53994b50bd3e72d0a0490eb4</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

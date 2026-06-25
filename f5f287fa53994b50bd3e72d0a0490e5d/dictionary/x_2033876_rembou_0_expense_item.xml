@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="be05aabb53d14390bd3e72d0a0490eee" label="Expense Item" max_length="40" name="x_2033876_rembou_0_expense_item" text_index="true" type="collection">
+        <element label="Receipt" max_length="40" name="receipt" type="file_attachment"/>
+        <element label="Amount" max_length="40" name="amount" type="currency"/>
+        <element label="Expense Date" max_length="40" name="expense_date" type="glide_date"/>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element label="Expense Claim" max_length="32" name="expense_claim" reference="x_2033876_rembou_0_u_expense_claim" type="reference"/>
+        <element choice="3" label="Tax Type" max_length="40" name="tax_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="default" sequence="0" value="default"/>
+            </choice>
+        </element>
+        <element choice="3" label="Cost Center" max_length="40" name="cost_center" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="defaut" sequence="0" value="defaut"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Expense Type" max_length="40" name="expense_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="default" sequence="0" value="default"/>
+            </choice>
+        </element>
+        <element choice="3" label="Qualification" max_length="40" name="qualification" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="default" sequence="0" value="default"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="expense_claim"/>
+        </index>
+    </element>
+</database>
