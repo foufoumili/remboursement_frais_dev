@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="aab71dd15375cb14bd3e72d0a0490ed2" label="trip" max_length="40" name="x_2033876_rembou_0_trip" type="collection">
+        <element label="Destination" max_length="150" name="destination" type="string"/>
+        <element label="Purpose" max_length="150" name="purpose" type="string"/>
+        <element label="Departure location" max_length="150" name="departure_location" type="string"/>
+        <element label="Trip Date" max_length="40" name="trip_date" type="glide_date"/>
+        <element label="Expense claim" max_length="32" name="expense_claim" reference="x_2033876_rembou_0_u_expense_claim" type="reference"/>
+        <index name="index">
+            <element name="expense_claim"/>
+        </index>
+    </element>
+</database>

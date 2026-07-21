@@ -5,8 +5,8 @@
         <cat_item/>
         <category/>
         <choice_direction>down</choice_direction>
-        <choice_field/>
-        <choice_table/>
+        <choice_field>tax_type</choice_field>
+        <choice_table>x_2033876_rembou_0_option_table</choice_table>
         <conversational_label/>
         <create_roles/>
         <default_html_value/>
@@ -52,7 +52,7 @@
         <price_if_checked>0</price_if_checked>
         <pricing_implications>false</pricing_implications>
         <published_ref/>
-        <question_text>tax type</question_text>
+        <question_text>Tax type</question_text>
         <read_only>false</read_only>
         <read_roles/>
         <read_script/>
@@ -82,14 +82,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-19 16:47:19</sys_created_on>
         <sys_id>75a9350253a583d0bd3e72d0a0490ef7</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_name>tax type</sys_name>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Tax type</sys_name>
         <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
         <sys_policy/>
         <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
         <sys_update_name>item_option_new_75a9350253a583d0bd3e72d0a0490ef7</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-06-19 16:47:19</sys_updated_on>
+        <sys_updated_on>2026-06-29 16:58:19</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>

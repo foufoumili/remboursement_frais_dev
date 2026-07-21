@@ -13,17 +13,17 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-06-19 16:39:34</sys_created_on>
         <sys_id>6a18f14e536583d0bd3e72d0a0490ea8</sys_id>
-        <sys_mod_count>19</sys_mod_count>
+        <sys_mod_count>27</sys_mod_count>
         <sys_name>Normal expenses</sys_name>
         <sys_package display_value="Remboursement de frais" source="x_2033876_rembou_0">f5f287fa53994b50bd3e72d0a0490e5d</sys_package>
         <sys_policy/>
         <sys_scope display_value="Remboursement de frais">f5f287fa53994b50bd3e72d0a0490e5d</sys_scope>
         <sys_update_name>item_option_new_set_6a18f14e536583d0bd3e72d0a0490ea8</sys_update_name>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-06-24 15:45:20</sys_updated_on>
+        <sys_updated_on>2026-06-29 16:58:34</sys_updated_on>
         <title>Normal expenses</title>
         <type>one_to_many</type>
-        <version>19</version>
+        <version>27</version>
         <write_roles/>
     </item_option_new_set>
 </record_update>

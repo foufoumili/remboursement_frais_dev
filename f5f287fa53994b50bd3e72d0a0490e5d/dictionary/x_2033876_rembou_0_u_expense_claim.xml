@@ -14,9 +14,13 @@
                 <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
             </choice>
         </element>
+        <element label="School/Services" max_length="40" name="school_services" type="string"/>
         <element label="Supplier Code" max_length="40" name="supplier_code" type="string"/>
         <element label="Coverage End" max_length="40" name="coverage_end" type="glide_date"/>
         <element label="Total Amount" max_length="40" name="total_amount" type="currency"/>
+        <element label="Home address" max_length="40" name="home_address" type="string"/>
+        <element label="Job title" max_length="40" name="job_title" type="string"/>
+        <element label="Supervisor" max_length="32" name="supervisor" reference="sys_user" type="reference"/>
         <element label="Coverage Start" max_length="40" name="coverage_start" type="glide_date"/>
     </element>
 </database>

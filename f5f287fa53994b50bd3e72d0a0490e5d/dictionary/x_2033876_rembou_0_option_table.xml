@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c7692c4853354314bd3e72d0a0490e7e" label="option table" max_length="40" name="x_2033876_rembou_0_option_table" type="collection">
+        <element choice="3" label="Tax type" max_length="40" name="tax_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="TVH" sequence="4" value="tvh"/>
+                <element inactive_on_update="false" label="TPS" sequence="1" value="tps"/>
+                <element inactive_on_update="false" label="TPS   TVQ" sequence="3" value="tps_tvq"/>
+                <element inactive_on_update="false" label="No tax" sequence="0" value="no_tax"/>
+                <element inactive_on_update="false" label="TVQ" sequence="2" value="tvq"/>
+            </choice>
+        </element>
+        <element choice="3" label="Expense type" max_length="40" name="expense_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Parking" sequence="4" value="parking"/>
+                <element inactive_on_update="false" label="Office Supplies" sequence="12" value="office_supplies"/>
+                <element inactive_on_update="false" label="Mileage" sequence="10" value="mileage"/>
+                <element inactive_on_update="false" label="Train" sequence="8" value="train"/>
+                <element inactive_on_update="false" label="Ride Sharing" sequence="6" value="ride_sharing"/>
+                <element inactive_on_update="false" label="Other" sequence="14" value="other"/>
+                <element inactive_on_update="false" label="Breakfast" sequence="0" value="breakfast"/>
+                <element inactive_on_update="false" label="Dinner" sequence="2" value="dinner"/>
+                <element inactive_on_update="false" label="Airfare" sequence="7" value="airfare"/>
+                <element inactive_on_update="false" label="Taxi" sequence="5" value="taxi"/>
+                <element inactive_on_update="false" label="Internet / Telecom" sequence="13" value="internet_telecom"/>
+                <element inactive_on_update="false" label="Registration Fee" sequence="11" value="registration_fee"/>
+                <element inactive_on_update="false" label="Bus" sequence="9" value="bus"/>
+                <element inactive_on_update="false" label="Hotel / Accommodation" sequence="3" value="hotel_accommodation"/>
+                <element inactive_on_update="false" label="Lunch" sequence="1" value="lunch"/>
+            </choice>
+        </element>
+    </element>
+</database>
